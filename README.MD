@@ -8,7 +8,7 @@ This project demonstrates how to build and deploy a secure serverless applicatio
 
 # 🌐 Live Demo
 
-**Website:** https://YOUR-STATIC-WEB-APP.azurestaticapps.net
+**Website:** https://icy-glacier-0e328ed00.7.azurestaticapps.net
 
 ---
 
